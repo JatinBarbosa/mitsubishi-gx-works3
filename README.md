@@ -123,3 +123,4 @@ Use Online > Read from PLC to pull the current program and parameters into a new
 Mitsubishi Gx Works3 and MELSEC are trademarks of Mitsubishi Electric Corporation. Screen layouts, dialog names, and transfer behavior may differ between software versions and CPU firmware revisions.
 
 <!-- m:c74c23c955 -->
+
